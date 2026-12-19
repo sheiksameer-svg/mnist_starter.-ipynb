@@ -37,7 +37,7 @@ Test Accuracy: 97.91%
 - MaxPooling layers
 - Model evaluation on test data
 
-Test Accuracy: 98.70%
+Test Accuracy: 98.97%
 
 Accuracy Improvement
 
